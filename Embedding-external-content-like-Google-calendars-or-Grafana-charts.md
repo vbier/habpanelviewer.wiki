@@ -1,10 +1,10 @@
-When embedding external content like google calendars or grafana charts in your HabPanel pages, there are two known problems:
+When embedding external content like google calendars or grafana charts in your HabPanel pages, there are two some problems:
 
 1. the browser component used by HabPanelViewer does not allow to embed http content in https pages
 
    In case you have the content under your control (e.g. grafana running on your server), make sure that the
    external content is also served using https.
-   Otherwise use a http URL for your Start Page.
+   Otherwise use a http URL for your start page.
 
 2. the external content might be password protected by basic authentication (urls have username and password in them)
 

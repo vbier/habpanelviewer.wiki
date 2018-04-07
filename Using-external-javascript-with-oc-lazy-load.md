@@ -4,6 +4,6 @@ If you really want to use absolute URLs, the JS URL has to have the exact same p
 accessing your HABPanel pages via URL https://openhabianpi:8443/habpanel/index.html#/, only javascript locations starting with https://openhabianpi:8443/ are allowed. 
 
 Examples of invalid URLs would be:
-http://openhabianpi:8443/
-https://openhabianpi:8444/
-https://openhabianpi.my.domain:8443/
+- http://openhabianpi:8443/  (protocol mismatch)
+- https://openhabianpi:8444/ (port mismatch)
+- https://openhabianpi.my.domain:8443/ (hostname mismatch, even when this is the same server)

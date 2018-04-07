@@ -12,4 +12,4 @@ When embedding external content like google calendars or grafana charts in your 
 
 3. the external page might redirect to a login page in case you are not logged in (e.g. google calendar)
 
-   In this case open the external page with the context menu "Go to URL..." and log in on the page. Afterwards browse back to you HabPanel page and you should be logged in there as well.
+   In this case open the external page with the context menu "Go to URL..." and log in on the page. Afterwards browse back to your HabPanel page and you should be logged in there as well.

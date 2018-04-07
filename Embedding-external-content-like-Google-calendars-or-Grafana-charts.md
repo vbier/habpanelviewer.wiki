@@ -6,7 +6,7 @@ When embedding external content like google calendars or grafana charts in your 
    external content is also served using https.
    Otherwise use a http URL for your start page.
 
-2. the external content might be password protected by basic authentication (urls have username and password in them)
+2. the browser component used by HabPanelViewer does not allow links to the external content having username and password in them
 
    In this case remove username and password from the URL. HabPanelViewer will show a dialog asking for login credentials.
 

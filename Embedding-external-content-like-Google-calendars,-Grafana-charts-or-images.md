@@ -1,4 +1,4 @@
-When embedding external content like google calendars or grafana charts in your HabPanel pages, there are some known problems. Some of this are cuased by restrictions imposed by the browser component used by HabPanelViewer (webview):
+When embedding external content like google calendars or grafana charts in your HabPanel pages, there are some known problems. Some of these are caused by restrictions imposed by the browser component used by HabPanelViewer (webview):
 
 1. webview does not allow to embed http content in https pages
 

@@ -7,4 +7,4 @@ If both of these are okay, the next thing to check is whether HPV can get update
 _server URL_/rest/events?topics=smarthome/items/_name of command item_/command  
 (make sure you replace _server URL_ and _name of command item_ with correct values)
 
-This should look as if the page is loading. If you now send a command to the command item with openHAB, you should see the command in the browser. Use a rule and sendCommand in order to send a command (not postUpdate!). If this does not work, check if your firewall allows your devices to communicate in the network.
+This should look as if the page is loading. If you now send a command to the command item with openHAB, you should see the command in the browser. Use a rule and _sendCommand_ in order to send a command (not _postUpdate_!). If this does not work, check if your firewall allows your devices to communicate in the network.

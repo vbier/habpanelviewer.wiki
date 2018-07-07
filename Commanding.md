@@ -1,3 +1,18 @@
+# Commanding HabPanelViewer
+
+## Send a command from openHAB
+Commands can be sent using different mechanisms. One way is to send commands with rules. An example rule that triggers on motion detection and turns on the screen could look like this:
+
+> rule "HABPanelViewer Screen"  
+> when  
+>    Item Motion_Contact changed from OPEN to CLOSED  
+> then  
+>    Tablet_Command.sendCommand("SCREEN_ON");  
+> end  
+
+This assumes that there is a contact item named Motion_Contact (that is configured as motion contact in HPV) and that the command item is named Tablet_Command.
+
+## If commanding does not work
 Things to check in case HPV does not receive commands:
 - Make sure you have the server URL (without path) in the Server URL preference, e.g. https://openhabserver:443
 - Make sure this URL is shown in the menu (instead of "not connected")

@@ -16,8 +16,12 @@ This assumes that there is a contact item named Motion_Contact (that is configur
 Things to check in case HPV does not receive commands:
 - Make sure you have the server URL (without path) in the Server URL preference, e.g. https://openhabserver:443
 - Make sure this URL is shown in the menu (instead of "not connected")
+- Check the _Status Information_ if other values can be obtained from openHAB. All reported items are also subscribed from openHAB and shown in square brackets. You might need to activate one of the sensors if you have not already done so.
 
-If both of these are okay, the next thing to check is whether HPV can get updates from the server:
+If these are okay, then the connection to openHAB is working and you should check in the openHAB events log if openHAB is actually sending commands. There should be an entry like this in the events.log:
+> 2018-07-08 07:21:57.923 [ome.event.ItemCommandEvent] - Item 'Tablet_Command' received command SCREEN_ON
+
+If _Status Information_ does show no subscribed values at all, the next thing to check is whether HPV can get updates from the server:
 - Open the following URL in chrome on your device:  
 _server URL_/rest/events?topics=smarthome/items/_name of command item_/command  
 (make sure you replace _server URL_ and _name of command item_ with correct values)

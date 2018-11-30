@@ -1,3 +1,5 @@
 # Welcome to the HABPanelViewer wiki!
 
-Feel free to add content that might be helpful for other users.
+For parts of HPV's functionality it is important that certain Android settings are correctly set. Sending values to openHAB or reacting to commands sent by openHAB need a working WIFI connection (even when the device is in stand-bye). It is also important that Android does not apply any power saving mechanisms to HPV.
+
+All of this has to be configured in the Android settings.

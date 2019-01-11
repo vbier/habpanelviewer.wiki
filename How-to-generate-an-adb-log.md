@@ -1,7 +1,8 @@
 Generate an adb log using the following steps:
 - Install your device driver for using adb. Everything you need will you find here:
 http://developer.android.com/tools/extras/oem-usb.html
-- Download adb executable for your OS
+- Download adb executable for your OS. It is contained in the SDK platform tools:
+https://developer.android.com/studio/releases/platform-tools
 - Connect your android device.
 - Verify if "Settings > Developer options > USB debugging" is checked, if not, check it.
 - Open a command prompt (windows) or terminal (linux / mac). 

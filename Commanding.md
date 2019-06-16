@@ -12,6 +12,11 @@ Commands can be sent using different mechanisms. One way is to send commands wit
 
 This assumes that there is a contact item named Motion_Contact (that is configured as motion contact in HPV) and that the command item is named Tablet_Command.
 
+You can send the same command using the openHAB console by typing:
+> smarthome:send Tablet_Command "SCREEN_ON"
+
+Make sure to quote the complete command in the console as shown above.
+
 ## If commanding does not work
 Things to check in case HPV does not receive commands:
 - Make sure you have the server URL (without path) in the Server URL preference, e.g. https://openhabserver:443

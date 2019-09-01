@@ -15,5 +15,5 @@ https://developer.android.com/studio/releases/platform-tools
 - Type in your cmd/terminal: **adb devices** to verify your device is properly connected.
 - If your device is properly detected, type in **adb logcat -v threadtime** to show the android log.
 - Clear the terminal window so it is empty
-- Start HPV and reproduce your error (or whatever) on your device.
+- Start HPV and reproduce the problem on your device
 - Right after, paste the whole cmd / terminal window into a paste-service like http://pastebin.com/ or save it to a file, zip it and send it via github private message

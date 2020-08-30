@@ -6,6 +6,6 @@ this connection is responsible for getting value updates needed by HPV, e.g. the
 3. **HPV sends value updates to openHAB using REST calls**  
 As the SSE connection can not be used to update values, HPV makes a separate REST call to openHAB's REST API every time it submits a value to openHAB. It uses the Server URL preference to construct the correct URL for the updates.
 
-So it is possible that the webview shows openHAB and also all values are updated, but HPV still shows the connection as not connected.
+So it is possible that the webview shows openHAB and also all values are updated, but HPV still shows the red border indicating a missing SSE connection.
 
 

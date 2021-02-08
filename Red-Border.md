@@ -7,4 +7,4 @@ Things to check in case HPV can is not correctly connected:
 3. Open the following URL in chrome on your device (not on a PC in your network, but on the device itself!): _serverURL_/rest/events?topics=smarthome/items/ (make sure to replace _serverURL_ with the correct URL)
 => you should see updates of openHAB items in the browser
 
-If point 2 does not show values, HPV will never be able to connect regardless of its configuration. The problem might be a faulty openHAB installation or a firewall intercepting the request.
+If point 3 does not show values, HPV will never be able to connect regardless of its configuration. The problem might be a faulty openHAB installation or a firewall intercepting the request.

@@ -1,4 +1,4 @@
-* update release notes and changelogs
+* update release notes
 * update versionName in app/build.gradle
 * submit as e.g. 0.9.21
 * git tag -a "0.9.21" -m "0.9.21"
